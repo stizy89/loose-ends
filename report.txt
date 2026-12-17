@@ -1,0 +1,6 @@
+4 notes / 5 findings
+broken     North/Log.md:3:1  [[Tide chart]]
+broken     South/Log.md:2:1  [[Tide chart]]
+broken     Survey.md:3:1  [[Tide chart]]
+ambiguous  Survey.md:4:1  North/Log.md, South/Log.md
+orphan     Tides.md:1:1
